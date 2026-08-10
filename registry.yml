@@ -1,21 +1,42 @@
 version: 1
-revision: 2026-08-10.1
+revision: 2026-08-10.2
 systemEpoch: 57
 entries:
   - id: examples
     name: Examples
     description: Sample panels and workers for learning and experimentation.
-    tags: [examples, learning, panels, workers]
+    tags:
+      - examples
+      - learning
+      - panels
+      - workers
     recommended: true
     url: git+https://github.com/panticonic/vibestudio-template-examples.git
     promoted:
       ref: refs/tags/v1.0.3
       commit: bc4b1ec5ecf6bbb4b3584db2f3e6d651da693aca
       snapshot: v1-sha256:159d39fc9223c186b2a50e07fad15aaf40087cbe1ca8349d13bf91725381544e
+  - id: google-workspace
+    name: Google Workspace
+    description: Connect Google Workspace and add a Gmail agent.
+    tags:
+      - gmail
+      - google
+      - integration
+    recommended: true
+    url: git+https://github.com/panticonic/vibestudio-template-google-workspace.git
+    promoted:
+      ref: refs/tags/v0.1.1
+      commit: 8bdccc9d5195da9cdb6123396a499f7986a2935b
+      snapshot: v1-sha256:83602476a3d46139181c23427128e1da30dd0cf79e9a55a2cc32a5186731b6fb
   - id: news
     name: News
     description: A news panel, feed tools, and an agent for collecting and briefing news.
-    tags: [agent, feeds, news, panel]
+    tags:
+      - agent
+      - feeds
+      - news
+      - panel
     recommended: true
     url: git+https://github.com/panticonic/vibestudio-template-news.git
     promoted:
@@ -25,7 +46,10 @@ entries:
   - id: spectrolite
     name: Spectrolite
     description: An MDX writing and editing workspace with collaborative agent tooling.
-    tags: [editor, mdx, writing]
+    tags:
+      - editor
+      - mdx
+      - writing
     recommended: true
     url: git+https://github.com/panticonic/vibestudio-template-spectrolite.git
     promoted:
