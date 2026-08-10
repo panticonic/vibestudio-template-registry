@@ -1,0 +1,34 @@
+version: 1
+revision: 2026-08-10.1
+systemEpoch: 57
+entries:
+  - id: examples
+    name: Examples
+    description: Sample panels and workers for learning and experimentation.
+    tags: [examples, learning, panels, workers]
+    recommended: true
+    url: git+https://github.com/panticonic/vibestudio-template-examples.git
+    promoted:
+      ref: refs/tags/v1.0.3
+      commit: bc4b1ec5ecf6bbb4b3584db2f3e6d651da693aca
+      snapshot: v1-sha256:159d39fc9223c186b2a50e07fad15aaf40087cbe1ca8349d13bf91725381544e
+  - id: news
+    name: News
+    description: A news panel, feed tools, and an agent for collecting and briefing news.
+    tags: [agent, feeds, news, panel]
+    recommended: true
+    url: git+https://github.com/panticonic/vibestudio-template-news.git
+    promoted:
+      ref: refs/tags/v1.0.2
+      commit: 090e1ba17abcd01a426b914a41d0a0218579b0ff
+      snapshot: v1-sha256:f6ad5837333dd3defb49f2cf334c1a551d4abacbef50acbbc48a3f649165bbdc
+  - id: spectrolite
+    name: Spectrolite
+    description: An MDX writing and editing workspace with collaborative agent tooling.
+    tags: [editor, mdx, writing]
+    recommended: true
+    url: git+https://github.com/panticonic/vibestudio-template-spectrolite.git
+    promoted:
+      ref: refs/tags/v1.0.3
+      commit: e6ddffbea9f28fef8988b6b612e017c8348917a0
+      snapshot: v1-sha256:27b61de2e6abc3fb952293be22e09acb4649b470406141c79b7f13eeafad824d
