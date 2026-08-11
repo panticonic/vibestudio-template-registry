@@ -1,5 +1,5 @@
 version: 1
-revision: 2026-08-10.2
+revision: 2026-08-11.1
 systemEpoch: 57
 entries:
   - id: examples
@@ -13,9 +13,9 @@ entries:
     recommended: true
     url: git+https://github.com/panticonic/vibestudio-template-examples.git
     promoted:
-      ref: refs/tags/v1.0.3
-      commit: bc4b1ec5ecf6bbb4b3584db2f3e6d651da693aca
-      snapshot: v1-sha256:159d39fc9223c186b2a50e07fad15aaf40087cbe1ca8349d13bf91725381544e
+      ref: refs/tags/v1.1.0
+      commit: bb5a211f7c791830d81e5ca074456e4ada7cc0d0
+      snapshot: v1-sha256:7ad6557bd7db6f5c63b4a3e6ecbbaa3ad39375d5b557c33adfdd53cf8fbf1101
   - id: google-workspace
     name: Google Workspace
     description: Connect Google Workspace and add a Gmail agent.
@@ -40,9 +40,9 @@ entries:
     recommended: true
     url: git+https://github.com/panticonic/vibestudio-template-news.git
     promoted:
-      ref: refs/tags/v1.0.2
-      commit: 090e1ba17abcd01a426b914a41d0a0218579b0ff
-      snapshot: v1-sha256:f6ad5837333dd3defb49f2cf334c1a551d4abacbef50acbbc48a3f649165bbdc
+      ref: refs/tags/v1.1.0
+      commit: 78cf0b7fd7fb04f3ac9efb67c995bd22a37df093
+      snapshot: v1-sha256:c0a49de2d610fa4661a64aefa666910a0a9e843ba8a2d56a583ee8752640daa5
   - id: spectrolite
     name: Spectrolite
     description: An MDX writing and editing workspace with collaborative agent tooling.
@@ -53,6 +53,6 @@ entries:
     recommended: true
     url: git+https://github.com/panticonic/vibestudio-template-spectrolite.git
     promoted:
-      ref: refs/tags/v1.0.3
-      commit: e6ddffbea9f28fef8988b6b612e017c8348917a0
-      snapshot: v1-sha256:27b61de2e6abc3fb952293be22e09acb4649b470406141c79b7f13eeafad824d
+      ref: refs/tags/v1.1.0
+      commit: 7b25af2d1145d101c98ce6356c257f7443378c91
+      snapshot: v1-sha256:3909587fbaed3f3701b7ed9bee74ab1839f0dd0e9ca20047cf928f1dbb30ca55
