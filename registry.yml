@@ -1,6 +1,6 @@
 version: 1
-revision: 2026-08-11.1
-systemEpoch: 57
+revision: 2026-08-13.1
+systemEpoch: 58
 entries:
   - id: examples
     name: Examples
@@ -13,9 +13,9 @@ entries:
     recommended: true
     url: git+https://github.com/panticonic/vibestudio-template-examples.git
     promoted:
-      ref: refs/tags/v1.1.0
-      commit: bb5a211f7c791830d81e5ca074456e4ada7cc0d0
-      snapshot: v1-sha256:7ad6557bd7db6f5c63b4a3e6ecbbaa3ad39375d5b557c33adfdd53cf8fbf1101
+      ref: refs/tags/v1.2.0
+      commit: 5c7112de76efd05b70bed6ef3e390738b10ff1fd
+      snapshot: v1-sha256:cfe4e6dcfae659dcfd9e32cb198e16f161067a539c373f1f94483ae95086ff63
   - id: google-workspace
     name: Google Workspace
     description: Connect Google Workspace and add a Gmail agent.
@@ -26,9 +26,9 @@ entries:
     recommended: true
     url: git+https://github.com/panticonic/vibestudio-template-google-workspace.git
     promoted:
-      ref: refs/tags/v0.1.1
-      commit: 8bdccc9d5195da9cdb6123396a499f7986a2935b
-      snapshot: v1-sha256:83602476a3d46139181c23427128e1da30dd0cf79e9a55a2cc32a5186731b6fb
+      ref: refs/tags/v0.2.0
+      commit: bfa4c1cbe3d00294b634c86d6d97638002f4ac09
+      snapshot: v1-sha256:bfdb60dc737ee45d45970e4d89cfa3c4a7d22a9bb7e33e1c1d806071dbe16d6b
   - id: news
     name: News
     description: A news panel, feed tools, and an agent for collecting and briefing news.
@@ -40,9 +40,9 @@ entries:
     recommended: true
     url: git+https://github.com/panticonic/vibestudio-template-news.git
     promoted:
-      ref: refs/tags/v1.1.0
-      commit: 78cf0b7fd7fb04f3ac9efb67c995bd22a37df093
-      snapshot: v1-sha256:c0a49de2d610fa4661a64aefa666910a0a9e843ba8a2d56a583ee8752640daa5
+      ref: refs/tags/v1.2.0
+      commit: bf7df72a5aae8b911712c14572155c729de6611b
+      snapshot: v1-sha256:bf27a293cdd2abd9365a053869f70e2549e062a88011cf158eb24dbf6e333c73
   - id: spectrolite
     name: Spectrolite
     description: An MDX writing and editing workspace with collaborative agent tooling.
@@ -53,6 +53,6 @@ entries:
     recommended: true
     url: git+https://github.com/panticonic/vibestudio-template-spectrolite.git
     promoted:
-      ref: refs/tags/v1.1.0
-      commit: 7b25af2d1145d101c98ce6356c257f7443378c91
-      snapshot: v1-sha256:3909587fbaed3f3701b7ed9bee74ab1839f0dd0e9ca20047cf928f1dbb30ca55
+      ref: refs/tags/v1.2.0
+      commit: 48dae37672f7749e48b4fab5d618e649e8be5286
+      snapshot: v1-sha256:6ba546b73cb87eb5244809816d8e016e590c83a31c2f32b0c32e9d813eff5fd7
