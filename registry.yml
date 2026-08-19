@@ -1,5 +1,5 @@
 version: 1
-revision: 2026-08-18.1
+revision: 2026-08-19.1
 systemEpoch: 60
 entries:
   - id: examples
@@ -13,9 +13,9 @@ entries:
     recommended: true
     url: git+https://github.com/panticonic/vibestudio-template-examples.git
     promoted:
-      ref: refs/tags/v1.2.3
-      commit: 2d8d091d8867d7c030e3951ddde247130b091c56
-      snapshot: v1-sha256:5ade220367685098c5a95e1f23e691565d90182e1089f6a41d58508cb40f0598
+      ref: refs/tags/v1.2.4
+      commit: 4d315154b131e272de503680e368fdf2e8d4e2dc
+      snapshot: v1-sha256:8ab94869d998f9f4458cc9433483447c96c5f95e73e65f14bf183624a4f09556
   - id: google-workspace
     name: Google Workspace
     description: Connect Google Workspace and add a Gmail agent.
