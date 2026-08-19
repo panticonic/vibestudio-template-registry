@@ -1,5 +1,5 @@
 version: 1
-revision: 2026-08-19.1
+revision: 2026-08-20.1
 systemEpoch: 60
 entries:
   - id: examples
@@ -26,9 +26,9 @@ entries:
     recommended: true
     url: git+https://github.com/panticonic/vibestudio-template-google-workspace.git
     promoted:
-      ref: refs/tags/v0.2.4
-      commit: 5f31aa2b6d1234f2e56f7f6c53da56c5410145a2
-      snapshot: v1-sha256:8063b01e0bfb7d0ce16c4933934342e702d7e3d79f0f26433e83b763b57e98e4
+      ref: refs/tags/v0.2.5
+      commit: 6a59decfaf6e0b5920f8aab3e083dc2cfd0e71c5
+      snapshot: v1-sha256:970cb40d3dd78044de437fe953b2ae6738ab0e71ebf9ce4da597cca74ecf6581
   - id: news
     name: News
     description: A news panel, feed tools, and an agent for collecting and briefing news.
@@ -40,9 +40,9 @@ entries:
     recommended: true
     url: git+https://github.com/panticonic/vibestudio-template-news.git
     promoted:
-      ref: refs/tags/v1.2.4
-      commit: 0633549fe3b253968eaba82b84f729876e90dfc0
-      snapshot: v1-sha256:371a540f3089a2b8bbbfc614c6c26bf05a14bb446538602d1deb11f8d91683cf
+      ref: refs/tags/v1.2.5
+      commit: 023d9b1c70297d7c108892d1f514820bf26ad13a
+      snapshot: v1-sha256:01b9576c027da84c933d1a72ae4f28881a6ff67df9079fdddcb983e99334f572
   - id: spectrolite
     name: Spectrolite
     description: An MDX writing and editing workspace with collaborative agent tooling.
@@ -53,6 +53,6 @@ entries:
     recommended: true
     url: git+https://github.com/panticonic/vibestudio-template-spectrolite.git
     promoted:
-      ref: refs/tags/v1.2.4
-      commit: 026bc75bf00b1860d1a8ae11574b6f002e5a8fc6
-      snapshot: v1-sha256:89a60c322aaa637fe3b3ada70eb79a707d4119b7d1c3c638069c9c7f5a8ce900
+      ref: refs/tags/v1.2.5
+      commit: c9c4ef269574bc90625c6dcea28bd8edccdb5dae
+      snapshot: v1-sha256:a97a02c89406561fef43db7144ccbd42128a5ca2793b0dd79575d2e1e1a1e855
