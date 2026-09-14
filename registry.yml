@@ -11,6 +11,13 @@ foundations:
   - id: system
     role: system
     url: git+https://github.com/panticonic/vibestudio-system.git
+development:
+  - id: system-testing
+    role: development
+    url: git+https://github.com/panticonic/vibestudio-system-testing.git
+    consumers:
+      - personal
+      - system
 entries:
   - id: examples
     name: Examples
